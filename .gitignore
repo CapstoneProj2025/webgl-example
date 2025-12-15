@@ -1,0 +1,12 @@
+.DS_Store
+
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+
+.vscode/
+.idea/
+
+node_modules/
